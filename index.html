@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQO STORE</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #070b2a, #0b0f3a);
+      color: #fff;
+      text-align: center;
+    }
+    h1 {
+      margin: 20px 0 5px;
+      font-size: 26px;
+    }
+    .sub {
+      color: #aaa;
+      font-size: 13px;
+    }
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      padding: 20px;
+    }
+    .menu button {
+      background: #1e2cff;
+      border: none;
+      padding: 14px;
+      border-radius: 20px;
+      color: white;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .menu button.active {
+      background: #4f6bff;
+      box-shadow: 0 0 10px #4f6bff;
+    }
+    .box {
+      margin: 10px 20px 30px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 20px;
+      padding: 15px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .row:last-child { border-bottom: none; }
+    .price { color: #2cffd2; }
+    .order {
+      display: block;
+      margin: 20px;
+      padding: 14px;
+      background: #00c853;
+      color: white;
+      text-decoration: none;
+      border-radius: 18px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>  <h1>FAQO STORE</h1>
+  <div class="sub">Fast • Aman • Terpercaya</div>  <div class="menu">
+    <button class="active" onclick="show('gp')">ROBux via Gamepass</button>
+    <button onclick="show('login')">ROBux via Login</button>
+    <button onclick="show('rf')">Code Redfinger</button>
+    <button onclick="show('joki')">Joki Game</button>
+  </div>  <div class="box" id="gp">
+    <div class="row"><span>100R</span><span class="price">15.000</span></div>
+    <div class="row"><span>200R</span><span class="price">29.500</span></div>
+    <div class="row"><span>300R</span><span class="price">44.000</span></div>
+    <div class="row"><span>400R</span><span class="price">58.000</span></div>
+    <div class="row"><span>500R</span><span class="price">72.000</span></div>
+  </div>  <div class="box" id="login" style="display:none;">
+    <div class="row"><span>100R</span><span class="price">14.000</span></div>
+    <div class="row"><span>200R</span><span class="price">28.000</span></div>
+  </div>  <div class="box" id="rf" style="display:none;">
+    <div class="row"><span>7 Day</span><span class="price">22.000</span></div>
+    <div class="row"><span>30 Day</span><span class="price">65.000</span></div>
+  </div>  <div class="box" id="joki" style="display:none;">
+    <div class="row"><span>AFK / Coin</span><span class="price">Chat Admin</span></div>
+  </div><a class="order" href="https://wa.me/6287855493683">ORDER VIA WHATSAPP</a>
+
+  <script>
+    function show(id) {
+      document.querySelectorAll('.box').forEach(b => b.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+      document.querySelectorAll('.menu button').forEach(b => b.classList.remove('active'));
+      event.target.classList.add('active');
+    }
+  </script></body>
+             </html>
